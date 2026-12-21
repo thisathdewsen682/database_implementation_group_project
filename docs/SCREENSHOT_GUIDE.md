@@ -12,6 +12,14 @@ This file is for our group only. `lecturer-repo.gitignore` keeps it, the draft d
 | `DEMO_VIDEO_SCRIPT.md` | a 4-minute plan for the demo video | record it, upload it unlisted, put the link on the guide's cover page |
 | `diagrams/` | the architecture and ER diagrams used in the guide and poster | reuse them, or redraw them in your own style |
 
+## Before you submit the guide
+
+1. Replace every yellow placeholder in `A2_Guide_SQLServer.docx` with your own details: Member 3, the lecturer, the date, the demo video link and the GitHub link.
+2. Read every section and change the wording into your own words. You must be able to explain everything in the viva.
+3. Fill in Appendix A (who did what) and the last sentence of Appendix B (AI tools used) honestly.
+4. Update the contents: right-click the table of contents > **Update Field** > **Update entire table**.
+5. **File > Save As > PDF**, named `Group7_A2_Guide.pdf`.
+
 ## Screenshot guide: how to take every figure
 
 The brief says screenshots must be **your own**, taken on **your group's computers**, and that copied screenshots get 0.
