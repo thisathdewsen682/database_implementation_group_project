@@ -1,0 +1,19 @@
+# Dependencies (run npm install to get them back)
+node_modules/
+
+# Secrets: never commit the real .env, only .env.example
+.env
+.env.*
+!.env.example
+
+# Build output
+frontend/dist/
+
+# Database backups and editor files
+*.bak
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+~$*

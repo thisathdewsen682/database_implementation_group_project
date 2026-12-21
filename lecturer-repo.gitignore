@@ -1,0 +1,44 @@
+# lecturer-repo.gitignore
+# Use this file instead of .gitignore for the GitHub repository we show the lecturer.
+# Besides secrets and generated files, it leaves out what only our group uses:
+# draft documents, raw screenshots and our own notes.
+#
+# How to use it (in the project folder, before the first "git add"):
+#     copy lecturer-repo.gitignore .gitignore
+#
+# Note: in a .gitignore a comment must be on its own line; text after a pattern
+# would become part of that pattern.
+
+# ---- Dependencies (npm install brings them back) ----
+node_modules/
+
+# ---- Secrets: only .env.example is shared ----
+.env
+.env.*
+!.env.example
+
+# ---- Build output ----
+frontend/dist/
+
+# ---- Backups, editor and Office temporary files ----
+*.bak
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+~$*
+
+# ---- Group-only files: not for the lecturer's repository ----
+# raw screenshots (they go into the guide PDF, which we submit separately)
+screenshot/
+# our draft guide and poster (we submit the PDFs separately)
+docs/*.docx
+docs/*.pptx
+docs/*.pdf
+# our plan for recording the demo video
+docs/DEMO_VIDEO_SCRIPT.md
+# our notes on taking the screenshots
+docs/SCREENSHOT_GUIDE.md
+# this file itself
+lecturer-repo.gitignore
